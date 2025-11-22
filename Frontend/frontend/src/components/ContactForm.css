@@ -1,0 +1,110 @@
+/* === MAIN WRAPPER FOR CENTERING ENTIRE PAGE CONTENT === */
+main {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center; 
+  align-items: center;       
+  padding: 20px;
+  box-sizing: border-box;
+  background: #f5f7fa;
+
+  padding-top: 100px; /* ⭐ prevents navbar from pushing form left */
+}
+
+/* === CONTACT FORM WRAPPER === */
+.form-wrapper {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: 0 auto; /* ⭐ ensures perfect horizontal centering */
+}
+
+/* === CONTACT FORM BOX === */
+.contact-form {
+  width: 100%;
+  background: #ffffff;
+  padding: 30px 35px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* === HEADING === */
+.contact-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* === INPUT FIELDS === */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  box-sizing: border-box;
+  transition: 0.3s ease;
+  font-family: inherit;
+}
+
+/* === FOCUS EFFECT === */
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #4f8cff;
+  box-shadow: 0 0 6px rgba(79, 140, 255, 0.25);
+  outline: none;
+}
+
+/* === BUTTON === */
+.contact-form button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  background: #4f8cff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 600;
+}
+
+.contact-form button:hover {
+  background: #3a6edc;
+}
+
+/* === STATUS MESSAGE === */
+.status {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: #444;
+}
+
+/* === ANIMATION === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 480px) {
+  .contact-form {
+    padding: 25px 20px;
+  }
+}

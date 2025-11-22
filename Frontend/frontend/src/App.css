@@ -1,0 +1,137 @@
+/* Navbar container */
+.navbar {
+  width: 100%;
+  height: 60px;
+  background: #007bff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Logo */
+.nav-logo {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Links container */
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Individual link */
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  padding: 8px 10px;
+  transition: color 0.2s;
+}
+
+.nav-links li a:hover {
+  color: #ffe082;
+}
+
+/* Login button */
+.nav-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: white;
+  color: #007bff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  background: #0056b3;
+  color: white;
+}
+
+/* Hamburger for mobile */
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  color: white;
+  cursor: pointer;
+}
+
+/* Responsive for screens <=768px */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    left: -100%;
+    flex-direction: column;
+    width: 100%;
+    background: #007bff;
+    padding: 20px 0;
+    text-align: center;
+    transition: left 0.3s ease-in-out;
+  }
+
+  .nav-links.open {
+    left: 0;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+
+  .nav-btn {
+    display: none;
+  }
+}
+
+/* ---------------------------------------------------------------- */
+/* CENTER ALL PAGES GLOBALLY */
+/* ---------------------------------------------------------------- */
+
+.page-wrapper {
+  margin-top: 80px; /* pushes below navbar */
+  width: 100%;
+  min-height: calc(100vh - 80px);
+  display: flex;
+  justify-content: center;  /* horizontal center */
+  align-items: flex-start;  /* vertical at top */
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Perfect centered white box for consistent look */
+.content-box {
+  width: 100%;
+  max-width: 700px;   /* limit width to keep page neat */
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+   
+
+
+/* Global body styling */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f0f4f8, #d9e2ec); /* professional gradient */
+  min-height: 100vh;
+}
+

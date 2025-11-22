@@ -1,0 +1,26 @@
+/* Just give space below the navbar */
+.page-container {
+  padding-top: 90px;  /* Adjust according to your navbar height */
+}
+
+/* PRODUCT FORM */
+.product-form {
+  width: 400px;
+  margin: auto;
+  background: #f3f3f3;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.product-form input,
+.product-form textarea {
+  width: 100%;
+  margin: 8px 0;
+  padding: 8px;
+}
+
+.preview-image {
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 10px;
+}
